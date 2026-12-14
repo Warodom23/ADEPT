@@ -1,0 +1,227 @@
+{
+ "n": 764,
+ "identical": 628,
+ "share": 0.8219895287958116,
+ "examples": [
+  {
+   "question": "Name a drug that can treat a disease that is associated with gene/protein CCDC63.",
+   "ablation": [
+    "List diseases linked to CCDC63.",
+    "Retrieve drugs for those diseases."
+   ],
+   "regenerated": [
+    "List diseases linked to CCDC63.",
+    "Retrieve drugs for listed diseases."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug (R)-N-(1-Methyl-Hexyl)-Formamide.",
+   "ablation": [
+    "List genes/proteins for (R)-N-(1-Methyl-Hexyl)-Formamide.",
+    "Retrieve diseases for those genes/proteins."
+   ],
+   "regenerated": [
+    "List genes/proteins for (R)-N-(1-Methyl-Hexyl)-Formamide.",
+    "Which disease connects to those genes/proteins?"
+   ]
+  },
+  {
+   "question": "Name a disease that is treated by a drug that is associated with gene/protein SLC25A1.",
+   "ablation": [
+    "List drugs linked to SLC25A1.",
+    "Retrieve diseases for those drugs."
+   ],
+   "regenerated": [
+    "List drugs linked to SLC25A1.",
+    "Identify diseases for those drugs."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug Canfosfamide.",
+   "ablation": [
+    "List genes/proteins linked to Canfosfamide.",
+    "Identify diseases connected to those genes/proteins."
+   ],
+   "regenerated": [
+    "List genes/proteins linked to Canfosfamide.",
+    "Which diseases correspond to those genes/proteins?"
+   ]
+  },
+  {
+   "question": "Name a effect/phenotype which is a side effect of drug that can treat disease vitamin A deficiency .",
+   "ablation": [
+    "List drugs for vitamin A deficiency.",
+    "Retrieve effects/phenotypes of those drugs."
+   ],
+   "regenerated": [
+    "List drugs for vitamin A deficiency.",
+    "Retrieve effects/phenotypes linked to those drugs."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug Iniparib.",
+   "ablation": [
+    "List genes/proteins linked to Iniparib.",
+    "Identify diseases connected to those genes/proteins."
+   ],
+   "regenerated": [
+    "List genes/proteins linked to Iniparib.",
+    "Which disease connects to those genes/proteins?"
+   ]
+  },
+  {
+   "question": "Name a effect/phenotype of a disease that is treated by drug Eltrombopag.",
+   "ablation": [
+    "List diseases associated with Eltrombopag.",
+    "Retrieve effects/phenotypes of those diseases."
+   ],
+   "regenerated": [
+    "List diseases associated with Eltrombopag.",
+    "Name an effect/phenotype of those diseases."
+   ]
+  },
+  {
+   "question": "Name a drug that can treat a disease that has phenotype Camptocormia.",
+   "ablation": [
+    "List diseases associated with Camptocormia.",
+    "Retrieve drugs linked to those diseases."
+   ],
+   "regenerated": [
+    "List diseases with Camptocormia.",
+    "Retrieve drugs for those diseases."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug Ancestim.",
+   "ablation": [
+    "List genes/proteins linked to Ancestim.",
+    "Identify diseases connected to those genes/proteins."
+   ],
+   "regenerated": [
+    "List genes/proteins linked to Ancestim.",
+    "Name diseases connected to those genes/proteins."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug Acetic Acid Salicyloyl-Amino-Ester.",
+   "ablation": [
+    "List genes/proteins linked to Acetic Acid Salicyloyl-Amino-Ester.",
+    "Identify diseases connected to those genes/proteins."
+   ],
+   "regenerated": [
+    "List genes/proteins for Acetic Acid Salicyloyl-Amino-Ester.",
+    "Retrieve diseases linked to those genes/proteins."
+   ]
+  },
+  {
+   "question": "Name a effect/phenotype which is a side effect of drug that can treat disease aorta coarctation.",
+   "ablation": [
+    "List drugs for aorta coarctation.",
+    "Retrieve effects/phenotypes of drug."
+   ],
+   "regenerated": [
+    "List drugs for aorta coarctation.",
+    "Retrieve effects/phenotypes linked to those drugs."
+   ]
+  },
+  {
+   "question": "Name a effect/phenotype of a disease that is treated by drug Urokinase.",
+   "ablation": [
+    "List diseases for Urokinase.",
+    "Retrieve effect/phenotype of those diseases."
+   ],
+   "regenerated": [
+    "List diseases associated with Urokinase.",
+    "Retrieve effects/phenotypes for those diseases."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug (6S)-1-chloro-3-[(4-fluorobenzyl)oxy]-6-(pyrrolidin-1-ylcarbonyl)pyrrolo[1,2-a]pyrazin-4(6H)-one.",
+   "ablation": [
+    "List genes/proteins for (6S)-1-chloro-3-[(4-fluorobenzyl)oxy]-6-(pyrrolidin-1-ylcarbonyl)pyrrolo[1,2-a]pyrazin-4(6H)-one.",
+    "Which disease corresponds to those genes/proteins?"
+   ],
+   "regenerated": [
+    "List genes/proteins for (6S)-1-chloro-3-[(4-fluorobenzyl)oxy]-6-(pyrrolidin-1-ylcarbonyl)pyrrolo[1,2-a]pyrazin-4(6H)-one.",
+    "Which disease corresponds to these genes/proteins?"
+   ]
+  },
+  {
+   "question": "Name a drug that can treat a disease that has phenotype Spontaneous cerebrospinal fluid leak.",
+   "ablation": [
+    "List diseases with Spontaneous cerebrospinal fluid leak.",
+    "Retrieve drugs for those diseases."
+   ],
+   "regenerated": [
+    "List diseases with Spontaneous cerebrospinal fluid leak.",
+    "Which drug treats those diseases?"
+   ]
+  },
+  {
+   "question": "Name a disease that is treated by a drug that is associated with gene/protein NCF1.",
+   "ablation": [
+    "List drugs linked to NCF1.",
+    "Retrieve diseases for those drugs."
+   ],
+   "regenerated": [
+    "List drugs linked to NCF1.",
+    "Name diseases for those drugs."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug Methocarbamol.",
+   "ablation": [
+    "List genes/proteins linked to Methocarbamol.",
+    "Identify diseases connected to those genes/proteins."
+   ],
+   "regenerated": [
+    "List genes/proteins linked to Methocarbamol.",
+    "Which diseases correspond to those genes/proteins?"
+   ]
+  },
+  {
+   "question": "Name a effect/phenotype which is a side effect of drug that can treat disease meningitis .",
+   "ablation": [
+    "List drugs for meningitis.",
+    "Retrieve effects/phenotypes of drug."
+   ],
+   "regenerated": [
+    "List drugs for meningitis.",
+    "Retrieve effects/phenotypes linked to those drugs."
+   ]
+  },
+  {
+   "question": "Name a effect/phenotype which is a side effect of drug that can treat disease vitiligo.",
+   "ablation": [
+    "List drugs for vitiligo.",
+    "Retrieve effects/phenotypes of drug."
+   ],
+   "regenerated": [
+    "List drugs for vitiligo.",
+    "Retrieve effects/phenotypes linked to those drugs."
+   ]
+  },
+  {
+   "question": "Name a drug that has a side effect which is also a phenotype of a disease oppositional defiant disorder .",
+   "ablation": [
+    "List all side effects for diseases.",
+    "Identify diseases related to oppositional defiant disorder."
+   ],
+   "regenerated": [
+    "List all side effects for each drug.",
+    "Identify diseases associated with oppositional defiant disorder."
+   ]
+  },
+  {
+   "question": "Name a disease that is related to a gene/protein that is associated with drug (2S)-2-(4-ethylphenoxy)-3-phenylpropanoic acid.",
+   "ablation": [
+    "List genes/proteins for (2S)-2-(4-ethylphenoxy)-3-phenylpropanoic acid.",
+    "Which disease corresponds to those genes/proteins?"
+   ],
+   "regenerated": [
+    "List genes/proteins for (2S)-2-(4-ethylphenoxy)-3-phenylpropanoic acid.",
+    "Which disease connects to those genes/proteins?"
+   ]
+  }
+ ]
+}

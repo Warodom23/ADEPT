@@ -1,0 +1,14 @@
+{
+  "_about": "Copy to lab_config.json and set the paths. Relative paths are read relative to this file. Keys starting with _ are ignored.",
+  "backbone": "Qwen/Qwen2.5-7B-Instruct",
+  "hf_home": null,
+  "gpu": "0",
+  "notebook": "/path/to/BRACED/src/training.ipynb",
+  "primekg_dedup": "../src/braced/primekg_dedup.py",
+  "lookups": "/path/to/data/processed/entity_lookups.pkl",
+  "relations": "/path/to/data/processed/relation_index.pkl",
+  "splits": "/path/to/cache/biohopr_splits.pkl",
+  "_braced_adapter": "set braced_adapter to BRACED's adapter folder to run BRACED as a compared system",
+  "braced_adapter": null,
+  "out_root": "../outputs"
+}

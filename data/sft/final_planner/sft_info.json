@@ -1,0 +1,33 @@
+{
+ "system_prompt": "You are a knowledge-graph reasoning planner. Break the question into 1 to 3 sub-queries, one for each hop from the entity named in the question to the answer. Each sub-query names the type of entity it retrieves and how it is related to the previous one. Output ONLY JSON: [{\"sub_query\": \"...\"}].",
+ "mix": "biohopr:2:3000,biohopr:1:all,biohopr3:3:all,biohopr3:2:800,biohopr3:1:400,biohopr_para:1:all,biohopr_para:2:all,biohopr3_para:1:all,biohopr3_para:2:all,biohopr3_para:3:all,metaqa:1:2500,metaqa:2:2500,metaqa:3:2500",
+ "stats": {
+  "train biohopr d2": 3000,
+  "dev biohopr d2": 150,
+  "train biohopr d1": 1457,
+  "dev biohopr d1": 76,
+  "train biohopr3 d3": 1548,
+  "dev biohopr3 d3": 150,
+  "train biohopr3 d2": 800,
+  "dev biohopr3 d2": 150,
+  "train biohopr3 d1": 400,
+  "dev biohopr3 d1": 89,
+  "train biohopr_para d1": 944,
+  "dev biohopr_para d1": 73,
+  "train biohopr_para d2": 838,
+  "dev biohopr_para d2": 150,
+  "train biohopr3_para d1": 592,
+  "dev biohopr3_para d1": 82,
+  "train biohopr3_para d2": 822,
+  "dev biohopr3_para d2": 150,
+  "train biohopr3_para d3": 526,
+  "dev biohopr3_para d3": 137,
+  "train metaqa d1": 2500,
+  "dev metaqa d1": 150,
+  "train metaqa d2": 2500,
+  "dev metaqa d2": 150,
+  "rejected phrasing metaqa d3": 1,
+  "train metaqa d3": 2500,
+  "dev metaqa d3": 150
+ }
+}

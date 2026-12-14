@@ -1,0 +1,11 @@
+{
+ "kept": 1509,
+ "of": 2400,
+ "rejected": {
+  "entity changed": 2378,
+  "operation missing": 308,
+  "answer type missing": 145,
+  "number changed": 98,
+  "direction changed": 83
+ }
+}

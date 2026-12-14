@@ -1,0 +1,1100 @@
+{
+ "dataset": "cwq",
+ "split": "dev",
+ "runs": {
+  "oracle": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.6346,
+    "macro_f1": 0.2979,
+    "micro_f1": 0.1647,
+    "macro_p": 0.2527,
+    "macro_r": 0.776,
+    "rog_hit": 0.8056,
+    "empty": 684,
+    "answers": {
+     "n": 3519,
+     "mean": 15.42,
+     "median": 5.0,
+     "p90": 41.0,
+     "max": 867.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.7347,
+    "macro_f1": 0.268,
+    "micro_f1": 0.118,
+    "macro_p": 0.2028,
+    "macro_r": 0.9727,
+    "rog_hit": 1.0,
+    "empty": 0,
+    "answers": {
+     "n": 2175,
+     "mean": 20.85,
+     "median": 13.0,
+     "p90": 48.0,
+     "max": 867.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.9621,
+    "macro_f1": 0.7052,
+    "micro_f1": 0.3901,
+    "macro_p": 0.6789,
+    "macro_r": 0.932,
+    "rog_hit": 1.0,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 13.53,
+     "median": 4.0,
+     "p90": 48.10000000000002,
+     "max": 179.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0,
+    "empty": 684,
+    "answers": {
+     "n": 684,
+     "mean": 0.0,
+     "median": 0.0,
+     "p90": 0.0,
+     "max": 0.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@gold": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.343,
+    "macro_f1": 0.3491,
+    "micro_f1": 0.2136,
+    "macro_p": 0.3183,
+    "macro_r": 0.6884,
+    "rog_hit": 0.7192,
+    "empty": 2,
+    "answers": {
+     "n": 3519,
+     "mean": 9.21,
+     "median": 3.0,
+     "p90": 25.0,
+     "max": 147.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.9213,
+    "path_acc": 0.8854
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.3223,
+    "macro_f1": 0.3463,
+    "micro_f1": 0.1709,
+    "macro_p": 0.283,
+    "macro_r": 0.8901,
+    "rog_hit": 0.914,
+    "empty": 0,
+    "answers": {
+     "n": 2175,
+     "mean": 12.24,
+     "median": 7.0,
+     "p90": 28.0,
+     "max": 114.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.9117,
+    "path_acc": 0.9117
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.7667,
+    "macro_f1": 0.72,
+    "micro_f1": 0.629,
+    "macro_p": 0.7644,
+    "macro_r": 0.7373,
+    "rog_hit": 0.8197,
+    "empty": 1,
+    "answers": {
+     "n": 660,
+     "mean": 4.48,
+     "median": 1.0,
+     "p90": 11.0,
+     "max": 97.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.953,
+    "path_acc": 0.7985
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0029,
+    "empty": 1,
+    "answers": {
+     "n": 684,
+     "mean": 4.16,
+     "median": 1.0,
+     "p90": 6.0,
+     "max": 147.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@1": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.1992,
+    "macro_f1": 0.2141,
+    "micro_f1": 0.1334,
+    "macro_p": 0.1749,
+    "macro_r": 0.5502,
+    "rog_hit": 0.5689,
+    "empty": 1,
+    "answers": {
+     "n": 3519,
+     "mean": 8.67,
+     "median": 2.0,
+     "p90": 24.0,
+     "max": 147.0
+    },
+    "depth_acc": 0.7672,
+    "rel1_acc": 0.9111,
+    "path_acc": 0.6995
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.3223,
+    "macro_f1": 0.3463,
+    "micro_f1": 0.1709,
+    "macro_p": 0.283,
+    "macro_r": 0.8901,
+    "rog_hit": 0.914,
+    "empty": 0,
+    "answers": {
+     "n": 2175,
+     "mean": 12.24,
+     "median": 7.0,
+     "p90": 28.0,
+     "max": 114.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.9117,
+    "path_acc": 0.9117
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0182,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 1.58,
+     "median": 1.0,
+     "p90": 1.0,
+     "max": 100.0
+    },
+    "depth_acc": 0.0,
+    "rel1_acc": 0.9091,
+    "path_acc": 0.0
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0029,
+    "empty": 1,
+    "answers": {
+     "n": 684,
+     "mean": 4.16,
+     "median": 1.0,
+     "p90": 6.0,
+     "max": 147.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@2": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.1688,
+    "macro_f1": 0.1574,
+    "micro_f1": 0.1313,
+    "macro_p": 0.1644,
+    "macro_r": 0.185,
+    "rog_hit": 0.2325,
+    "empty": 111,
+    "answers": {
+     "n": 3519,
+     "mean": 6.48,
+     "median": 2.0,
+     "p90": 15.0,
+     "max": 215.0
+    },
+    "depth_acc": 0.2328,
+    "rel1_acc": 0.9139,
+    "path_acc": 0.2025
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.0405,
+    "macro_f1": 0.0361,
+    "micro_f1": 0.0268,
+    "macro_p": 0.034,
+    "macro_r": 0.0755,
+    "rog_hit": 0.1241,
+    "empty": 52,
+    "answers": {
+     "n": 2175,
+     "mean": 7.82,
+     "median": 2.0,
+     "p90": 19.0,
+     "max": 215.0
+    },
+    "depth_acc": 0.0,
+    "rel1_acc": 0.9021,
+    "path_acc": 0.0216
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.7667,
+    "macro_f1": 0.72,
+    "micro_f1": 0.629,
+    "macro_p": 0.7644,
+    "macro_r": 0.7373,
+    "rog_hit": 0.8197,
+    "empty": 1,
+    "answers": {
+     "n": 660,
+     "mean": 4.48,
+     "median": 1.0,
+     "p90": 11.0,
+     "max": 97.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.953,
+    "path_acc": 0.7985
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0102,
+    "empty": 58,
+    "answers": {
+     "n": 684,
+     "mean": 4.12,
+     "median": 1.0,
+     "p90": 7.0,
+     "max": 103.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@nb": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.3203,
+    "macro_f1": 0.328,
+    "micro_f1": 0.2006,
+    "macro_p": 0.296,
+    "macro_r": 0.6494,
+    "rog_hit": 0.6786,
+    "empty": 23,
+    "answers": {
+     "n": 3519,
+     "mean": 9.44,
+     "median": 3.0,
+     "p90": 25.0,
+     "max": 140.0
+    },
+    "depth_acc": 0.9044,
+    "rel1_acc": 0.9164,
+    "path_acc": 0.818
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.2975,
+    "macro_f1": 0.3224,
+    "micro_f1": 0.1617,
+    "macro_p": 0.2592,
+    "macro_r": 0.8382,
+    "rog_hit": 0.8598,
+    "empty": 2,
+    "answers": {
+     "n": 2175,
+     "mean": 12.46,
+     "median": 7.0,
+     "p90": 28.0,
+     "max": 114.0
+    },
+    "depth_acc": 0.9039,
+    "rel1_acc": 0.9057,
+    "path_acc": 0.8377
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.7273,
+    "macro_f1": 0.6865,
+    "micro_f1": 0.6104,
+    "macro_p": 0.724,
+    "macro_r": 0.7004,
+    "rog_hit": 0.7742,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 4.33,
+     "median": 1.0,
+     "p90": 11.0,
+     "max": 94.0
+    },
+    "depth_acc": 0.9061,
+    "rel1_acc": 0.9515,
+    "path_acc": 0.753
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0102,
+    "empty": 21,
+    "answers": {
+     "n": 684,
+     "mean": 4.74,
+     "median": 1.0,
+     "p90": 7.0,
+     "max": 140.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@plan": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.3143,
+    "macro_f1": 0.3216,
+    "micro_f1": 0.1966,
+    "macro_p": 0.2896,
+    "macro_r": 0.6364,
+    "rog_hit": 0.6604,
+    "empty": 33,
+    "answers": {
+     "n": 3519,
+     "mean": 8.87,
+     "median": 3.0,
+     "p90": 23.0,
+     "max": 114.0
+    },
+    "depth_acc": 0.8899,
+    "rel1_acc": 0.915,
+    "path_acc": 0.7986
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.2989,
+    "macro_f1": 0.3235,
+    "micro_f1": 0.1647,
+    "macro_p": 0.2595,
+    "macro_r": 0.829,
+    "rog_hit": 0.8423,
+    "empty": 2,
+    "answers": {
+     "n": 2175,
+     "mean": 11.88,
+     "median": 7.0,
+     "p90": 28.0,
+     "max": 114.0
+    },
+    "depth_acc": 0.8943,
+    "rel1_acc": 0.9067,
+    "path_acc": 0.8244
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.6909,
+    "macro_f1": 0.6482,
+    "micro_f1": 0.5561,
+    "macro_p": 0.689,
+    "macro_r": 0.6611,
+    "rog_hit": 0.7364,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 3.94,
+     "median": 1.0,
+     "p90": 9.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8758,
+    "rel1_acc": 0.9424,
+    "path_acc": 0.7136
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0088,
+    "empty": 31,
+    "answers": {
+     "n": 684,
+     "mean": 4.07,
+     "median": 1.0,
+     "p90": 6.0,
+     "max": 94.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@plan-sq": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.3322,
+    "macro_f1": 0.3365,
+    "micro_f1": 0.2173,
+    "macro_p": 0.3079,
+    "macro_r": 0.5817,
+    "rog_hit": 0.6053,
+    "empty": 38,
+    "answers": {
+     "n": 3519,
+     "mean": 7.56,
+     "median": 2.0,
+     "p90": 18.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8899,
+    "rel1_acc": 0.7774,
+    "path_acc": 0.7055
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.337,
+    "macro_f1": 0.3539,
+    "micro_f1": 0.1774,
+    "macro_p": 0.2978,
+    "macro_r": 0.7462,
+    "rog_hit": 0.7641,
+    "empty": 8,
+    "answers": {
+     "n": 2175,
+     "mean": 10.1,
+     "median": 4.0,
+     "p90": 24.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8943,
+    "rel1_acc": 0.7338,
+    "path_acc": 0.7122
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.6606,
+    "macro_f1": 0.6282,
+    "micro_f1": 0.5726,
+    "macro_p": 0.66,
+    "macro_r": 0.6422,
+    "rog_hit": 0.7045,
+    "empty": 1,
+    "answers": {
+     "n": 660,
+     "mean": 4.04,
+     "median": 1.0,
+     "p90": 10.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8758,
+    "rel1_acc": 0.9212,
+    "path_acc": 0.6833
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0044,
+    "empty": 29,
+    "answers": {
+     "n": 684,
+     "mean": 2.91,
+     "median": 1.0,
+     "p90": 4.0,
+     "max": 93.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@plan-mix": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.3484,
+    "macro_f1": 0.3553,
+    "micro_f1": 0.2255,
+    "macro_p": 0.321,
+    "macro_r": 0.6387,
+    "rog_hit": 0.6604,
+    "empty": 32,
+    "answers": {
+     "n": 3519,
+     "mean": 8.03,
+     "median": 3.0,
+     "p90": 21.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8899,
+    "rel1_acc": 0.8607,
+    "path_acc": 0.7735
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.3531,
+    "macro_f1": 0.373,
+    "micro_f1": 0.1848,
+    "macro_p": 0.3092,
+    "macro_r": 0.827,
+    "rog_hit": 0.8423,
+    "empty": 5,
+    "answers": {
+     "n": 2175,
+     "mean": 10.74,
+     "median": 5.0,
+     "p90": 27.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8943,
+    "rel1_acc": 0.8336,
+    "path_acc": 0.7913
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.6939,
+    "macro_f1": 0.6649,
+    "micro_f1": 0.6217,
+    "macro_p": 0.6929,
+    "macro_r": 0.6801,
+    "rog_hit": 0.7394,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 3.92,
+     "median": 1.0,
+     "p90": 10.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8758,
+    "rel1_acc": 0.95,
+    "path_acc": 0.7152
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0058,
+    "empty": 27,
+    "answers": {
+     "n": 684,
+     "mean": 3.37,
+     "median": 1.0,
+     "p90": 5.0,
+     "max": 94.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@gold+and": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.5036,
+    "macro_f1": 0.4914,
+    "micro_f1": 0.3073,
+    "macro_p": 0.4785,
+    "macro_r": 0.6746,
+    "rog_hit": 0.7042,
+    "empty": 2,
+    "answers": {
+     "n": 3519,
+     "mean": 5.53,
+     "median": 1.0,
+     "p90": 17.0,
+     "max": 147.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.9213,
+    "path_acc": 0.8854
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.5821,
+    "macro_f1": 0.5766,
+    "micro_f1": 0.2837,
+    "macro_p": 0.5422,
+    "macro_r": 0.8677,
+    "rog_hit": 0.8901,
+    "empty": 0,
+    "answers": {
+     "n": 2175,
+     "mean": 6.43,
+     "median": 2.0,
+     "p90": 18.0,
+     "max": 85.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.9117,
+    "path_acc": 0.9117
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.7667,
+    "macro_f1": 0.72,
+    "micro_f1": 0.629,
+    "macro_p": 0.7644,
+    "macro_r": 0.7373,
+    "rog_hit": 0.8197,
+    "empty": 1,
+    "answers": {
+     "n": 660,
+     "mean": 4.48,
+     "median": 1.0,
+     "p90": 11.0,
+     "max": 97.0
+    },
+    "depth_acc": 1.0,
+    "rel1_acc": 0.953,
+    "path_acc": 0.7985
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0015,
+    "empty": 1,
+    "answers": {
+     "n": 684,
+     "mean": 3.67,
+     "median": 1.0,
+     "p90": 5.0,
+     "max": 147.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@nb+and": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.4754,
+    "macro_f1": 0.4661,
+    "micro_f1": 0.286,
+    "macro_p": 0.451,
+    "macro_r": 0.6367,
+    "rog_hit": 0.6644,
+    "empty": 23,
+    "answers": {
+     "n": 3519,
+     "mean": 5.77,
+     "median": 1.0,
+     "p90": 17.0,
+     "max": 140.0
+    },
+    "depth_acc": 0.9044,
+    "rel1_acc": 0.9164,
+    "path_acc": 0.818
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.5485,
+    "macro_f1": 0.5458,
+    "micro_f1": 0.2653,
+    "macro_p": 0.51,
+    "macro_r": 0.8176,
+    "rog_hit": 0.8372,
+    "empty": 2,
+    "answers": {
+     "n": 2175,
+     "mean": 6.68,
+     "median": 2.0,
+     "p90": 18.0,
+     "max": 109.0
+    },
+    "depth_acc": 0.9039,
+    "rel1_acc": 0.9057,
+    "path_acc": 0.8377
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.7273,
+    "macro_f1": 0.6865,
+    "micro_f1": 0.6133,
+    "macro_p": 0.724,
+    "macro_r": 0.7004,
+    "rog_hit": 0.7742,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 4.29,
+     "median": 1.0,
+     "p90": 11.0,
+     "max": 94.0
+    },
+    "depth_acc": 0.9061,
+    "rel1_acc": 0.9515,
+    "path_acc": 0.753
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0088,
+    "empty": 21,
+    "answers": {
+     "n": 684,
+     "mean": 4.31,
+     "median": 1.0,
+     "p90": 6.0,
+     "max": 140.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@plan+and": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.4695,
+    "macro_f1": 0.4594,
+    "micro_f1": 0.2833,
+    "macro_p": 0.4446,
+    "macro_r": 0.6255,
+    "rog_hit": 0.6505,
+    "empty": 33,
+    "answers": {
+     "n": 3519,
+     "mean": 5.34,
+     "median": 1.0,
+     "p90": 15.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8899,
+    "rel1_acc": 0.915,
+    "path_acc": 0.7986
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.5499,
+    "macro_f1": 0.5465,
+    "micro_f1": 0.2769,
+    "macro_p": 0.5102,
+    "macro_r": 0.8114,
+    "rog_hit": 0.8262,
+    "empty": 2,
+    "answers": {
+     "n": 2175,
+     "mean": 6.23,
+     "median": 2.0,
+     "p90": 18.0,
+     "max": 95.0
+    },
+    "depth_acc": 0.8943,
+    "rel1_acc": 0.9067,
+    "path_acc": 0.8244
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.6909,
+    "macro_f1": 0.6482,
+    "micro_f1": 0.5589,
+    "macro_p": 0.689,
+    "macro_r": 0.6611,
+    "rog_hit": 0.7364,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 3.9,
+     "median": 1.0,
+     "p90": 9.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8758,
+    "rel1_acc": 0.9424,
+    "path_acc": 0.7136
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0088,
+    "empty": 31,
+    "answers": {
+     "n": 684,
+     "mean": 3.91,
+     "median": 1.0,
+     "p90": 6.0,
+     "max": 94.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@plan-sq+and": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.4461,
+    "macro_f1": 0.435,
+    "micro_f1": 0.276,
+    "macro_p": 0.4226,
+    "macro_r": 0.5762,
+    "rog_hit": 0.6002,
+    "empty": 38,
+    "answers": {
+     "n": 3519,
+     "mean": 5.4,
+     "median": 1.0,
+     "p90": 15.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8899,
+    "rel1_acc": 0.7774,
+    "path_acc": 0.7055
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.5214,
+    "macro_f1": 0.5132,
+    "micro_f1": 0.2487,
+    "macro_p": 0.4834,
+    "macro_r": 0.7373,
+    "rog_hit": 0.7568,
+    "empty": 8,
+    "answers": {
+     "n": 2175,
+     "mean": 6.62,
+     "median": 2.0,
+     "p90": 17.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8943,
+    "rel1_acc": 0.7338,
+    "path_acc": 0.7122
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.6606,
+    "macro_f1": 0.6282,
+    "micro_f1": 0.5726,
+    "macro_p": 0.66,
+    "macro_r": 0.6422,
+    "rog_hit": 0.7045,
+    "empty": 1,
+    "answers": {
+     "n": 660,
+     "mean": 4.04,
+     "median": 1.0,
+     "p90": 10.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8758,
+    "rel1_acc": 0.9212,
+    "path_acc": 0.6833
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0015,
+    "empty": 29,
+    "answers": {
+     "n": 684,
+     "mean": 2.81,
+     "median": 1.0,
+     "p90": 4.0,
+     "max": 93.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  },
+  "scorer@plan-mix+and": {
+   "all": {
+    "n": 3519,
+    "hits1": 0.4768,
+    "macro_f1": 0.4666,
+    "micro_f1": 0.2983,
+    "macro_p": 0.4502,
+    "macro_r": 0.6292,
+    "rog_hit": 0.6522,
+    "empty": 32,
+    "answers": {
+     "n": 3519,
+     "mean": 5.4,
+     "median": 1.0,
+     "p90": 15.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8899,
+    "rel1_acc": 0.8607,
+    "path_acc": 0.7735
+   },
+   "depth 1": {
+    "n": 2175,
+    "hits1": 0.5609,
+    "macro_f1": 0.5531,
+    "micro_f1": 0.2728,
+    "macro_p": 0.5182,
+    "macro_r": 0.8117,
+    "rog_hit": 0.8294,
+    "empty": 5,
+    "answers": {
+     "n": 2175,
+     "mean": 6.56,
+     "median": 2.0,
+     "p90": 18.0,
+     "max": 151.0
+    },
+    "depth_acc": 0.8943,
+    "rel1_acc": 0.8336,
+    "path_acc": 0.7913
+   },
+   "depth 2": {
+    "n": 660,
+    "hits1": 0.6939,
+    "macro_f1": 0.6649,
+    "micro_f1": 0.6248,
+    "macro_p": 0.6929,
+    "macro_r": 0.6801,
+    "rog_hit": 0.7394,
+    "empty": 0,
+    "answers": {
+     "n": 660,
+     "mean": 3.88,
+     "median": 1.0,
+     "p90": 10.0,
+     "max": 97.0
+    },
+    "depth_acc": 0.8758,
+    "rel1_acc": 0.95,
+    "path_acc": 0.7152
+   },
+   "depth none": {
+    "n": 684,
+    "hits1": 0.0,
+    "macro_f1": 0.0,
+    "micro_f1": 0.0,
+    "macro_p": 0.0,
+    "macro_r": 0.0,
+    "rog_hit": 0.0044,
+    "empty": 27,
+    "answers": {
+     "n": 684,
+     "mean": 3.16,
+     "median": 1.0,
+     "p90": 4.7000000000000455,
+     "max": 94.0
+    },
+    "depth_acc": null,
+    "rel1_acc": null,
+    "path_acc": null
+   }
+  }
+ },
+ "ceilings": {
+  "all": {
+   "n": 3519,
+   "hit": 0.8093,
+   "oracle_f1": 0.7915,
+   "semantic_reach": 0.8056
+  },
+  "depth 1": {
+   "n": 2175,
+   "hit": 1.0,
+   "oracle_f1": 0.985,
+   "semantic_reach": 1.0
+  },
+  "depth 2": {
+   "n": 660,
+   "hit": 1.0,
+   "oracle_f1": 0.9555,
+   "semantic_reach": 1.0
+  },
+  "depth none": {
+   "n": 684,
+   "hit": 0.019,
+   "oracle_f1": 0.018,
+   "semantic_reach": 0.0
+  }
+ },
+ "scorer": "~/braced_lab/study3_fb/runs/fb_cwq/relscore/model.npz",
+ "seconds": 90.9
+}

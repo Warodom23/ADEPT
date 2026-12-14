@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# local configuration and run outputs
+configs/lab_config.json
+outputs/
+
+# model files and graph caches
+*.safetensors
+*.bin
+*.npz
+*.pkl

@@ -1,0 +1,19 @@
+# CPU stages: graph, execution, cut-off model, evaluation
+numpy
+pandas
+matplotlib
+scipy
+pyahocorasick
+
+# Freebase stage: download and read the RoG subgraphs
+huggingface_hub
+pyarrow
+
+# GPU stages: planner training, plan generation, paraphrasing, GRPO
+# (versions used for the reported runs, with Python 3.12 and CUDA 12.9)
+torch~=2.13.0
+transformers~=5.14.0
+peft~=0.19.0
+bitsandbytes~=0.50.0
+accelerate
+datasets

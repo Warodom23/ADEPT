@@ -1,0 +1,245 @@
+[
+ {
+  "n": 1657,
+  "macro_f1": 0.9834057304497862,
+  "plan_ok": 0.9722389861194931,
+  "depth_ok": 0.9933614966807484,
+  "json_ok": 1.0,
+  "groups": {
+   "biohopr/d1": {
+    "n": 76,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9868
+   },
+   "biohopr/d2": {
+    "n": 150,
+    "macro_f1": 0.9659,
+    "plan_ok": 0.9867
+   },
+   "biohopr3/d1": {
+    "n": 89,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9438
+   },
+   "biohopr3/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9533
+   },
+   "biohopr3/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9667
+   },
+   "biohopr3_para/d1": {
+    "n": 82,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9756
+   },
+   "biohopr3_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9867,
+    "plan_ok": 0.98
+   },
+   "biohopr3_para/d3": {
+    "n": 137,
+    "macro_f1": 0.9197,
+    "plan_ok": 0.8686
+   },
+   "biohopr_para/d1": {
+    "n": 73,
+    "macro_f1": 0.9931,
+    "plan_ok": 0.9863
+   },
+   "biohopr_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9625,
+    "plan_ok": 0.9933
+   },
+   "metaqa/d1": {
+    "n": 150,
+    "macro_f1": 0.9884,
+    "plan_ok": 1.0
+   },
+   "metaqa/d2": {
+    "n": 150,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9933
+   },
+   "metaqa/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   }
+  },
+  "updates": 0,
+  "rollouts": 0,
+  "skipped": 0,
+  "skip_rate": 0.0,
+  "seconds": 89.6,
+  "mean_reward_recent": null,
+  "tag": "sft"
+ },
+ {
+  "n": 1657,
+  "macro_f1": 0.9827896572250829,
+  "plan_ok": 0.9746529873264936,
+  "depth_ok": 0.992154496077248,
+  "json_ok": 1.0,
+  "groups": {
+   "biohopr/d1": {
+    "n": 76,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9868
+   },
+   "biohopr/d2": {
+    "n": 150,
+    "macro_f1": 0.9659,
+    "plan_ok": 0.9933
+   },
+   "biohopr3/d1": {
+    "n": 89,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9551
+   },
+   "biohopr3/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9533
+   },
+   "biohopr3/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9733
+   },
+   "biohopr3_para/d1": {
+    "n": 82,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9878
+   },
+   "biohopr3_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9867,
+    "plan_ok": 0.98
+   },
+   "biohopr3_para/d3": {
+    "n": 137,
+    "macro_f1": 0.9197,
+    "plan_ok": 0.8686
+   },
+   "biohopr_para/d1": {
+    "n": 73,
+    "macro_f1": 0.9931,
+    "plan_ok": 1.0
+   },
+   "biohopr_para/d2": {
+    "n": 150,
+    "macro_f1": 0.949,
+    "plan_ok": 0.98
+   },
+   "metaqa/d1": {
+    "n": 150,
+    "macro_f1": 0.9884,
+    "plan_ok": 1.0
+   },
+   "metaqa/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   },
+   "metaqa/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   }
+  },
+  "updates": 100,
+  "rollouts": 4617,
+  "skipped": 4517,
+  "skip_rate": 0.9783409140134286,
+  "seconds": 2510.7,
+  "mean_reward_recent": 0.9912,
+  "tag": "ckpt_100"
+ },
+ {
+  "n": 1657,
+  "macro_f1": 0.9821861569233328,
+  "plan_ok": 0.9740494870247435,
+  "depth_ok": 0.9915509957754979,
+  "json_ok": 1.0,
+  "groups": {
+   "biohopr/d1": {
+    "n": 76,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9868
+   },
+   "biohopr/d2": {
+    "n": 150,
+    "macro_f1": 0.9659,
+    "plan_ok": 0.9933
+   },
+   "biohopr3/d1": {
+    "n": 89,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9551
+   },
+   "biohopr3/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9533
+   },
+   "biohopr3/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9733
+   },
+   "biohopr3_para/d1": {
+    "n": 82,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9878
+   },
+   "biohopr3_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9867,
+    "plan_ok": 0.98
+   },
+   "biohopr3_para/d3": {
+    "n": 137,
+    "macro_f1": 0.9124,
+    "plan_ok": 0.8613
+   },
+   "biohopr_para/d1": {
+    "n": 73,
+    "macro_f1": 0.9931,
+    "plan_ok": 1.0
+   },
+   "biohopr_para/d2": {
+    "n": 150,
+    "macro_f1": 0.949,
+    "plan_ok": 0.98
+   },
+   "metaqa/d1": {
+    "n": 150,
+    "macro_f1": 0.9884,
+    "plan_ok": 1.0
+   },
+   "metaqa/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   },
+   "metaqa/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   }
+  },
+  "updates": 132,
+  "rollouts": 8000,
+  "skipped": 7868,
+  "skip_rate": 0.9835,
+  "seconds": 4251.2,
+  "mean_reward_recent": 0.9952,
+  "tag": "last"
+ }
+]

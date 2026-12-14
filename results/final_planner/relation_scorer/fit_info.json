@@ -1,0 +1,1001 @@
+{
+ "model": "~/braced_lab/study3_joint2/relscore/model.npz",
+ "best_epoch": 1,
+ "history": [
+  {
+   "epoch": 1,
+   "loss": 0.003525736513809872,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 2,
+   "loss": 0.0002891025087206169,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 3,
+   "loss": 0.00017346726320579788,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 4,
+   "loss": 0.00012529779050454842,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 5,
+   "loss": 9.830171685716513e-05,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 6,
+   "loss": 8.102702406633125e-05,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 7,
+   "loss": 6.908686922526475e-05,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 8,
+   "loss": 6.0284164748821154e-05,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 9,
+   "loss": 5.35169597871282e-05,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  },
+  {
+   "epoch": 10,
+   "loss": 4.815942398479661e-05,
+   "dev_acc_multi": 1.0,
+   "seconds": 0.3
+  }
+ ],
+ "counts": {
+  "train biohopr: items used": 8123,
+  "train biohopr: hops": 14669,
+  "train biohopr: gold relation not at the frontier": 68,
+  "train biohopr: plan types differ from the gold path": 3,
+  "train biohopr3: items used": 3730,
+  "train biohopr3: hops": 8374,
+  "train metaqa: items used": 5981,
+  "train metaqa: hops": 11977,
+  "train metaqa: no plan": 323282,
+  "train metaqa: plan types differ from the gold path": 19,
+  "dev biohopr: items used": 276,
+  "dev biohopr: hops": 472,
+  "dev biohopr: gold relation not at the frontier": 2,
+  "dev biohopr3: items used": 523,
+  "dev biohopr3: hops": 1174,
+  "dev metaqa: items used": 897,
+  "dev metaqa: hops": 1796,
+  "dev metaqa: no plan": 38238,
+  "dev metaqa: plan types differ from the gold path": 3
+ },
+ "n_train": 35020,
+ "n_dev": 3442,
+ "dev": {
+  "all": {
+   "n": 3442,
+   "learned": 1.0,
+   "lexicon": 0.989540964555491
+  },
+  "biohopr": {
+   "n": 472,
+   "learned": 1.0,
+   "lexicon": 0.9788135593220338
+  },
+  "biohopr3": {
+   "n": 1174,
+   "learned": 1.0,
+   "lexicon": 0.9778534923339012
+  },
+  "biohopr3|SEED:disease -> drug": {
+   "n": 59,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:disease -> effect/phenotype": {
+   "n": 17,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:disease -> gene/protein": {
+   "n": 86,
+   "learned": 1.0,
+   "lexicon": 0.6976744186046512
+  },
+  "biohopr3|SEED:drug -> disease": {
+   "n": 49,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:drug -> effect/phenotype": {
+   "n": 12,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:drug -> gene/protein": {
+   "n": 79,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:effect/phenotype -> disease": {
+   "n": 65,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:effect/phenotype -> drug": {
+   "n": 16,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:gene/protein -> disease": {
+   "n": 63,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:gene/protein -> drug": {
+   "n": 77,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|disease -> drug": {
+   "n": 89,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|disease -> effect/phenotype": {
+   "n": 69,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|disease -> gene/protein": {
+   "n": 83,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|drug -> disease": {
+   "n": 78,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|drug -> effect/phenotype": {
+   "n": 56,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|drug -> gene/protein": {
+   "n": 58,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|effect/phenotype -> drug": {
+   "n": 8,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|gene/protein -> disease": {
+   "n": 89,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|gene/protein -> drug": {
+   "n": 121,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> drug": {
+   "n": 36,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> effect/phenotype": {
+   "n": 6,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> gene/protein": {
+   "n": 34,
+   "learned": 1.0,
+   "lexicon": 0.7352941176470589
+  },
+  "biohopr|SEED:drug -> disease": {
+   "n": 21,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:drug -> effect/phenotype": {
+   "n": 2,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:drug -> gene/protein": {
+   "n": 84,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> disease": {
+   "n": 15,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> drug": {
+   "n": 9,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> gene/protein": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 0.0
+  },
+  "biohopr|SEED:gene/protein -> disease": {
+   "n": 30,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:gene/protein -> drug": {
+   "n": 36,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|disease -> drug": {
+   "n": 26,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|disease -> effect/phenotype": {
+   "n": 10,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|disease -> gene/protein": {
+   "n": 7,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|drug -> disease": {
+   "n": 19,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|drug -> effect/phenotype": {
+   "n": 16,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|drug -> gene/protein": {
+   "n": 9,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|effect/phenotype -> drug": {
+   "n": 2,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|gene/protein -> disease": {
+   "n": 79,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|gene/protein -> drug": {
+   "n": 30,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa": {
+   "n": 1796,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> genre": {
+   "n": 32,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> language": {
+   "n": 9,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> person": {
+   "n": 495,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> rating": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> tag": {
+   "n": 24,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> year": {
+   "n": 45,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:person -> movie": {
+   "n": 283,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:tag -> movie": {
+   "n": 8,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> genre": {
+   "n": 102,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> language": {
+   "n": 62,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> person": {
+   "n": 234,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> year": {
+   "n": 113,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|person -> movie": {
+   "n": 388,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "multi": {
+   "n": 1412,
+   "learned": 1.0,
+   "lexicon": 0.9992917847025495
+  },
+  "single": {
+   "n": 2030,
+   "learned": 1.0,
+   "lexicon": 0.9827586206896551
+  }
+ },
+ "train": {
+  "all": {
+   "n": 35020,
+   "learned": 1.0,
+   "lexicon": 0.9859508852084523
+  },
+  "biohopr": {
+   "n": 14669,
+   "learned": 1.0,
+   "lexicon": 0.9822073760992569
+  },
+  "biohopr3": {
+   "n": 8374,
+   "learned": 1.0,
+   "lexicon": 0.9726534511583472
+  },
+  "biohopr3|SEED:disease -> drug": {
+   "n": 443,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:disease -> effect/phenotype": {
+   "n": 152,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:disease -> gene/protein": {
+   "n": 604,
+   "learned": 1.0,
+   "lexicon": 0.6208609271523179
+  },
+  "biohopr3|SEED:drug -> disease": {
+   "n": 369,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:drug -> effect/phenotype": {
+   "n": 110,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:drug -> gene/protein": {
+   "n": 477,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:effect/phenotype -> disease": {
+   "n": 484,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:effect/phenotype -> drug": {
+   "n": 74,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:gene/protein -> disease": {
+   "n": 440,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|SEED:gene/protein -> drug": {
+   "n": 577,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|disease -> drug": {
+   "n": 556,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|disease -> effect/phenotype": {
+   "n": 550,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|disease -> gene/protein": {
+   "n": 603,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|drug -> disease": {
+   "n": 530,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|drug -> effect/phenotype": {
+   "n": 418,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|drug -> gene/protein": {
+   "n": 500,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|effect/phenotype -> disease": {
+   "n": 40,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|effect/phenotype -> drug": {
+   "n": 101,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|gene/protein -> disease": {
+   "n": 477,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr3|gene/protein -> drug": {
+   "n": 869,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> disease": {
+   "n": 15,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> drug": {
+   "n": 1351,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> effect/phenotype": {
+   "n": 64,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:disease -> gene/protein": {
+   "n": 829,
+   "learned": 1.0,
+   "lexicon": 0.7080820265379976
+  },
+  "biohopr|SEED:drug -> disease": {
+   "n": 540,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:drug -> effect/phenotype": {
+   "n": 73,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:drug -> gene/protein": {
+   "n": 2777,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> disease": {
+   "n": 458,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> drug": {
+   "n": 223,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> effect/phenotype": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:effect/phenotype -> gene/protein": {
+   "n": 29,
+   "learned": 1.0,
+   "lexicon": 0.3448275862068966
+  },
+  "biohopr|SEED:exposure -> gene/protein": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:gene/protein -> disease": {
+   "n": 835,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|SEED:gene/protein -> drug": {
+   "n": 874,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|disease -> drug": {
+   "n": 957,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|disease -> effect/phenotype": {
+   "n": 179,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|disease -> gene/protein": {
+   "n": 256,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|drug -> disease": {
+   "n": 584,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|drug -> effect/phenotype": {
+   "n": 838,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|drug -> gene/protein": {
+   "n": 333,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|effect/phenotype -> disease": {
+   "n": 4,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|effect/phenotype -> drug": {
+   "n": 29,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|gene/protein -> disease": {
+   "n": 2640,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "biohopr|gene/protein -> drug": {
+   "n": 779,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa": {
+   "n": 11977,
+   "learned": 1.0,
+   "lexicon": 0.9998330132754446
+  },
+  "metaqa|SEED:genre|movie -> person": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:language|movie -> genre": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> genre": {
+   "n": 209,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> language": {
+   "n": 52,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> person": {
+   "n": 3139,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> rating": {
+   "n": 4,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> tag": {
+   "n": 166,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie -> year": {
+   "n": 290,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie|person -> genre": {
+   "n": 1,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie|person -> person": {
+   "n": 4,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:movie|year -> person": {
+   "n": 2,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|SEED:person -> movie": {
+   "n": 2036,
+   "learned": 1.0,
+   "lexicon": 0.9990176817288802
+  },
+  "metaqa|SEED:tag -> movie": {
+   "n": 76,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> genre": {
+   "n": 754,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> language": {
+   "n": 382,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> person": {
+   "n": 1633,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|movie -> year": {
+   "n": 804,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "metaqa|person -> movie": {
+   "n": 2423,
+   "learned": 1.0,
+   "lexicon": 1.0
+  },
+  "multi": {
+   "n": 12171,
+   "learned": 1.0,
+   "lexicon": 0.9990962123079451
+  },
+  "single": {
+   "n": 22849,
+   "learned": 1.0,
+   "lexicon": 0.9789487504923629
+  }
+ },
+ "dev_confusions": [],
+ "top_words": {
+  "contraindication": [],
+  "directed_by": [
+   [
+    "director",
+    1.879
+   ],
+   [
+    "direct",
+    1.233
+   ]
+  ],
+  "disease_disease": [],
+  "disease_phenotype_negative": [],
+  "disease_phenotype_positive": [
+   [
+    "symptom",
+    0.727
+   ],
+   [
+    "include",
+    0.682
+   ],
+   [
+    "phenotype",
+    0.507
+   ],
+   [
+    "effect",
+    0.468
+   ],
+   [
+    "disease",
+    0.463
+   ],
+   [
+    "have",
+    0.3
+   ]
+  ],
+  "disease_protein": [
+   [
+    "link",
+    0.938
+   ],
+   [
+    "implicat",
+    0.773
+   ],
+   [
+    "relat",
+    0.491
+   ],
+   [
+    "protein",
+    0.384
+   ],
+   [
+    "gene",
+    0.384
+   ],
+   [
+    "associat",
+    0.327
+   ],
+   [
+    "disease",
+    0.326
+   ]
+  ],
+  "drug_effect": [
+   [
+    "side",
+    0.539
+   ],
+   [
+    "effect",
+    0.482
+   ],
+   [
+    "phenotype",
+    0.337
+   ],
+   [
+    "caus",
+    0.337
+   ],
+   [
+    "have",
+    0.302
+   ]
+  ],
+  "drug_protein": [
+   [
+    "target",
+    0.539
+   ],
+   [
+    "drug",
+    0.535
+   ],
+   [
+    "protein",
+    0.321
+   ],
+   [
+    "gene",
+    0.321
+   ]
+  ],
+  "exposure_bioprocess": [],
+  "exposure_disease": [],
+  "exposure_protein": [],
+  "has_genre": [],
+  "has_imdb_rating": [],
+  "has_tags": [
+   [
+    "topic",
+    0.377
+   ],
+   [
+    "tagg",
+    0.377
+   ],
+   [
+    "tag",
+    0.319
+   ]
+  ],
+  "in_language": [
+   [
+    "spoken",
+    0.3
+   ],
+   [
+    "movy",
+    0.3
+   ],
+   [
+    "language",
+    0.3
+   ]
+  ],
+  "indication": [
+   [
+    "drug",
+    1.062
+   ],
+   [
+    "can",
+    1.05
+   ],
+   [
+    "indicat",
+    0.884
+   ],
+   [
+    "disease",
+    0.84
+   ],
+   [
+    "used",
+    0.588
+   ],
+   [
+    "treat",
+    0.563
+   ],
+   [
+    "tetradyl",
+    0.373
+   ],
+   [
+    "sulfate",
+    0.373
+   ],
+   [
+    "synoviti",
+    0.3
+   ],
+   [
+    "malignant",
+    0.3
+   ],
+   [
+    "dysgerminou",
+    0.3
+   ],
+   [
+    "cell",
+    0.3
+   ]
+  ],
+  "off-label use": [],
+  "pathway_protein": [],
+  "phenotype_phenotype": [],
+  "phenotype_protein": [],
+  "release_year": [
+   [
+    "year",
+    0.335
+   ],
+   [
+    "releas",
+    0.312
+   ],
+   [
+    "release",
+    0.3
+   ]
+  ],
+  "starred_actors": [
+   [
+    "member",
+    0.88
+   ],
+   [
+    "cast",
+    0.88
+   ],
+   [
+    "starr",
+    0.868
+   ],
+   [
+    "act",
+    0.619
+   ],
+   [
+    "actor",
+    0.611
+   ],
+   [
+    "gilcrease",
+    0.3
+   ],
+   [
+    "film",
+    0.288
+   ]
+  ],
+  "written_by": [
+   [
+    "writer",
+    1.612
+   ],
+   [
+    "wrote",
+    1.523
+   ],
+   [
+    "screenwriter",
+    1.163
+   ],
+   [
+    "written",
+    1.128
+   ],
+   [
+    "lord",
+    0.3
+   ],
+   [
+    "little",
+    0.3
+   ],
+   [
+    "fauntleyor",
+    0.3
+   ],
+   [
+    "people",
+    0.175
+   ]
+  ]
+ },
+ "seconds": 26.2
+}

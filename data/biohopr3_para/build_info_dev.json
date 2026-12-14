@@ -1,0 +1,8 @@
+{
+ "kept": 399,
+ "of": 523,
+ "rejected": {
+  "entity changed": 356,
+  "answer type missing": 101
+ }
+}

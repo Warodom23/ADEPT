@@ -1,0 +1,245 @@
+{
+ "stop": "max rollouts (8000)",
+ "updates": 132,
+ "rollouts": 8000,
+ "skipped": 7868,
+ "skip_rate": 0.9835,
+ "skip_by_dataset": {
+  "biohopr": {
+   "rollouts": 1908,
+   "skipped": 1878,
+   "skip_rate": 0.9842767295597484
+  },
+  "biohopr3": {
+   "rollouts": 1186,
+   "skipped": 1182,
+   "skip_rate": 0.9966273187183811
+  },
+  "biohopr3_para": {
+   "rollouts": 872,
+   "skipped": 837,
+   "skip_rate": 0.9598623853211009
+  },
+  "biohopr_para": {
+   "rollouts": 787,
+   "skipped": 767,
+   "skip_rate": 0.974587039390089
+  },
+  "metaqa": {
+   "rollouts": 3247,
+   "skipped": 3204,
+   "skip_rate": 0.9867570064675085
+  }
+ },
+ "best_update": 0,
+ "best_dev": {
+  "n": 1657,
+  "macro_f1": 0.9834057304497862,
+  "plan_ok": 0.9722389861194931,
+  "depth_ok": 0.9933614966807484,
+  "json_ok": 1.0,
+  "groups": {
+   "biohopr/d1": {
+    "n": 76,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9868
+   },
+   "biohopr/d2": {
+    "n": 150,
+    "macro_f1": 0.9659,
+    "plan_ok": 0.9867
+   },
+   "biohopr3/d1": {
+    "n": 89,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9438
+   },
+   "biohopr3/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9533
+   },
+   "biohopr3/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9667
+   },
+   "biohopr3_para/d1": {
+    "n": 82,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9756
+   },
+   "biohopr3_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9867,
+    "plan_ok": 0.98
+   },
+   "biohopr3_para/d3": {
+    "n": 137,
+    "macro_f1": 0.9197,
+    "plan_ok": 0.8686
+   },
+   "biohopr_para/d1": {
+    "n": 73,
+    "macro_f1": 0.9931,
+    "plan_ok": 0.9863
+   },
+   "biohopr_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9625,
+    "plan_ok": 0.9933
+   },
+   "metaqa/d1": {
+    "n": 150,
+    "macro_f1": 0.9884,
+    "plan_ok": 1.0
+   },
+   "metaqa/d2": {
+    "n": 150,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9933
+   },
+   "metaqa/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   }
+  },
+  "updates": 0,
+  "rollouts": 0,
+  "skipped": 0,
+  "skip_rate": 0.0,
+  "seconds": 89.6,
+  "mean_reward_recent": null,
+  "tag": "sft"
+ },
+ "start_dev": {
+  "n": 1657,
+  "macro_f1": 0.9834057304497862,
+  "plan_ok": 0.9722389861194931,
+  "depth_ok": 0.9933614966807484,
+  "json_ok": 1.0,
+  "groups": {
+   "biohopr/d1": {
+    "n": 76,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9868
+   },
+   "biohopr/d2": {
+    "n": 150,
+    "macro_f1": 0.9659,
+    "plan_ok": 0.9867
+   },
+   "biohopr3/d1": {
+    "n": 89,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9438
+   },
+   "biohopr3/d2": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9533
+   },
+   "biohopr3/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9667
+   },
+   "biohopr3_para/d1": {
+    "n": 82,
+    "macro_f1": 1.0,
+    "plan_ok": 0.9756
+   },
+   "biohopr3_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9867,
+    "plan_ok": 0.98
+   },
+   "biohopr3_para/d3": {
+    "n": 137,
+    "macro_f1": 0.9197,
+    "plan_ok": 0.8686
+   },
+   "biohopr_para/d1": {
+    "n": 73,
+    "macro_f1": 0.9931,
+    "plan_ok": 0.9863
+   },
+   "biohopr_para/d2": {
+    "n": 150,
+    "macro_f1": 0.9625,
+    "plan_ok": 0.9933
+   },
+   "metaqa/d1": {
+    "n": 150,
+    "macro_f1": 0.9884,
+    "plan_ok": 1.0
+   },
+   "metaqa/d2": {
+    "n": 150,
+    "macro_f1": 0.9933,
+    "plan_ok": 0.9933
+   },
+   "metaqa/d3": {
+    "n": 150,
+    "macro_f1": 1.0,
+    "plan_ok": 1.0
+   }
+  },
+  "updates": 0,
+  "rollouts": 0,
+  "skipped": 0,
+  "skip_rate": 0.0,
+  "seconds": 89.6,
+  "mean_reward_recent": null,
+  "tag": "sft"
+ },
+ "checks": 3,
+ "seconds": 4251.3,
+ "prompts": {
+  "used: biohopr": 4457,
+  "used: biohopr3": 2748,
+  "used: biohopr3_para": 1940,
+  "used: biohopr_para": 1782,
+  "used: metaqa": 7500
+ },
+ "dev_rows": 1657,
+ "args": {
+  "cmd": "train",
+  "data": "~/braced_lab/study3_joint2/data",
+  "sft": "~/braced_lab/study3_joint2/data/sft",
+  "graph": "~/braced_lab/study3_joint2/cache/typed_graph.npz",
+  "metaqa_graph": "~/braced_lab/study3_joint2/cache/metaqa_graph.npz",
+  "max_sq": 3,
+  "out": "~/braced_lab/study3_joint2/planner_grpo",
+  "init_adapter": "~/braced_lab/study3_joint2/planner/best",
+  "backbone": "~/braced_lab/model/Qwen2.5-7B-Instruct",
+  "system": "study3",
+  "no_4bit": false,
+  "group": 8,
+  "temp": 1.3,
+  "top_p": 0.95,
+  "max_new": 160,
+  "lr": 1e-05,
+  "weight_decay": 0.01,
+  "clip": 1.0,
+  "std_norm": false,
+  "max_updates": 1500,
+  "max_rollouts": 8000,
+  "ckpt_every": 100,
+  "patience": 5,
+  "min_gain": 0.0001,
+  "select": "f1",
+  "dev_n": 0,
+  "q_batch": 8,
+  "gen_batch": 64,
+  "log_every": 20,
+  "log_rollouts": 400,
+  "seed": 0,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.0,
+  "tiny_test": null,
+  "debug_random_reward": false
+ }
+}

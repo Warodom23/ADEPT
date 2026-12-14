@@ -1,0 +1,160 @@
+{
+ "train": {
+  "rows": 18427,
+  "stats": {
+   "used: biohopr": 4457,
+   "used: biohopr3": 2748,
+   "used: biohopr3_para": 1940,
+   "used: biohopr_para": 1782,
+   "used: metaqa": 7500
+  },
+  "non_plan_reward": 0.0,
+  "seconds": 14.3,
+  "gold_target_reward": {
+   "biohopr/d1": {
+    "n": 1457,
+    "mean": 0.9995,
+    "share_full": 0.9986
+   },
+   "biohopr/d2": {
+    "n": 3000,
+    "mean": 0.9678,
+    "share_full": 0.6873
+   },
+   "biohopr3/d1": {
+    "n": 400,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3/d2": {
+    "n": 800,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3/d3": {
+    "n": 1548,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3_para/d1": {
+    "n": 592,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3_para/d2": {
+    "n": 822,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3_para/d3": {
+    "n": 526,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr_para/d1": {
+    "n": 944,
+    "mean": 0.9993,
+    "share_full": 0.9989
+   },
+   "biohopr_para/d2": {
+    "n": 838,
+    "mean": 0.9657,
+    "share_full": 0.6862
+   },
+   "metaqa/d1": {
+    "n": 2500,
+    "mean": 0.9814,
+    "share_full": 0.9512
+   },
+   "metaqa/d2": {
+    "n": 2500,
+    "mean": 0.9996,
+    "share_full": 0.9996
+   },
+   "metaqa/d3": {
+    "n": 2500,
+    "mean": 1.0,
+    "share_full": 1.0
+   }
+  }
+ },
+ "dev": {
+  "rows": 1657,
+  "stats": {
+   "used: biohopr": 226,
+   "used: biohopr3": 389,
+   "used: biohopr3_para": 369,
+   "used: biohopr_para": 223,
+   "used: metaqa": 450
+  },
+  "non_plan_reward": 0.0,
+  "seconds": 1.3,
+  "gold_target_reward": {
+   "biohopr/d1": {
+    "n": 76,
+    "mean": 0.9933,
+    "share_full": 0.9868
+   },
+   "biohopr/d2": {
+    "n": 150,
+    "mean": 0.9659,
+    "share_full": 0.7333
+   },
+   "biohopr3/d1": {
+    "n": 89,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3/d2": {
+    "n": 150,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3/d3": {
+    "n": 150,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3_para/d1": {
+    "n": 82,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3_para/d2": {
+    "n": 150,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr3_para/d3": {
+    "n": 137,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "biohopr_para/d1": {
+    "n": 73,
+    "mean": 0.9931,
+    "share_full": 0.9863
+   },
+   "biohopr_para/d2": {
+    "n": 150,
+    "mean": 0.969,
+    "share_full": 0.74
+   },
+   "metaqa/d1": {
+    "n": 150,
+    "mean": 0.9884,
+    "share_full": 0.9667
+   },
+   "metaqa/d2": {
+    "n": 150,
+    "mean": 1.0,
+    "share_full": 1.0
+   },
+   "metaqa/d3": {
+    "n": 150,
+    "mean": 1.0,
+    "share_full": 1.0
+   }
+  }
+ }
+}

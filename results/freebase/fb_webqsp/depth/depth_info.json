@@ -1,0 +1,26 @@
+{
+ "train": 2708,
+ "train_depths": {
+  "1": 2697,
+  "2": 11
+ },
+ "majority": 1,
+ "splits": {
+  "dev": {
+   "n": 234,
+   "accuracy": 0.9957,
+   "majority_accuracy": 0.9957,
+   "predicted": {
+    "1": 246
+   }
+  },
+  "test": {
+   "n": 1553,
+   "accuracy": 0.9961,
+   "majority_accuracy": 0.9961,
+   "predicted": {
+    "1": 1628
+   }
+  }
+ }
+}

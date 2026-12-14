@@ -1,0 +1,41 @@
+{
+ "counts": {
+  "dev/d1": 89,
+  "dev/d2": 217,
+  "dev/d3": 217,
+  "test/d1": 192,
+  "test/d2": 438,
+  "test/d3": 438,
+  "train/d1": 634,
+  "train/d2": 1548,
+  "train/d3": 1548
+ },
+ "stats": {
+  "gold size out of range": 1887,
+  "source among the answers": 21,
+  "sig drug:drug_protein>disease_protein>indication": 189,
+  "sig drug:drug_protein>disease_protein>disease_phenotype": 187,
+  "sig gene/protein:drug_protein>indication>disease_protein": 162,
+  "sig gene/protein:drug_protein>indication>disease_phenotype": 143,
+  "sig gene/protein:drug_protein>drug_effect>disease_phenotype": 25,
+  "sig disease:disease_protein>drug_protein>indication": 199,
+  "sig disease:disease_protein>drug_protein>drug_effect": 129,
+  "sig gene/protein:disease_protein>indication>drug_protein": 111,
+  "sig gene/protein:disease_protein>indication>drug_effect": 58,
+  "sig gene/protein:disease_protein>disease_phenotype>drug_effect": 46,
+  "sig drug:indication>disease_protein>drug_protein": 50,
+  "sig drug:indication>disease_phenotype>drug_effect": 14,
+  "sig disease:indication>drug_protein>disease_protein": 133,
+  "sig disease:indication>drug_effect>disease_phenotype": 1,
+  "sig drug:drug_effect>disease_phenotype>disease_protein": 0,
+  "sig drug:drug_effect>disease_phenotype>indication": 0,
+  "sig effect/phenotype:drug_effect>drug_protein>disease_protein": 27,
+  "sig effect/phenotype:drug_effect>indication>disease_protein": 41,
+  "sig effect/phenotype:drug_effect>indication>disease_phenotype": 21,
+  "sig disease:disease_phenotype>drug_effect>drug_protein": 12,
+  "sig disease:disease_phenotype>drug_effect>indication": 11,
+  "sig effect/phenotype:disease_phenotype>disease_protein>drug_protein": 400,
+  "sig effect/phenotype:disease_phenotype>indication>drug_protein": 149,
+  "sig effect/phenotype:disease_phenotype>indication>drug_effect": 95
+ }
+}
